@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://thelandconsultants.com/blog/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -129,6 +129,12 @@
   <url>
     <loc>https://thelandconsultants.com/blog/protecting-survey-stakes-huntsville-jobsite-checklist/</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thelandconsultants.com/blog/how-to-read-property-survey-drawing-before-construction/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
